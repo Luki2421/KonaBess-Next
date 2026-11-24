@@ -9,7 +9,11 @@ plugins {
 
 android {
     namespace = 'com.ireddragonicy.konabessnext'
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
     
     buildFeatures {
         buildConfig = true
